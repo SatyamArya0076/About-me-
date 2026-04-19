@@ -1,15 +1,18 @@
-#Satyam Arya 
+ 
 
-**👋 Hi, I'm Satyam Arya**
+  **👋 Hi, I'm Satyam Arya**
 
 🚀 Passionate Developer | 💻 Java & Full-Stack Enthusiast | 📊 Learning Data Science
 
+
 **🔥 About Me**
+
 🎓 Student & aspiring software developer
 💡 Interested in Java, Web Development & Machine Learning
 🌱 Currently learning Advanced Java, Backend Development & ML models
 🎯 Goal: To build impactful real-world projects
 📍 Based in India
+
 **🛠️ Tech Stack**
 
 **💻 Programming Languages**
@@ -18,10 +21,13 @@ Java ☕
 Python 🐍
 SQL 🗄️
 
+
+
 **🌐 Web Development**
 
 HTML, CSS, JavaScript
 React (Learning)
+
 
 **⚙️ Tools & Technologies**
 
@@ -29,6 +35,8 @@ Git & GitHub
 VS Code
 IntelliJ IDEA
 MySQL
+
+
 
 **📂 Projects**
 
@@ -55,9 +63,13 @@ Dashboard-style frontend with clean UI
 💼 LinkedIn: (Add your link)
 📧 Email: (Add your email)
 
+
+
 **✨ Quote**
 
 "Code, Learn, Build, Repeat 🚀"
+
+
 
 **⚡ Fun Fact**
 
